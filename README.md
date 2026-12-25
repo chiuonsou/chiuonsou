@@ -18,6 +18,8 @@ Throughout my coursework and exploration, I have developed foundational skills i
 ## Tool I Used
 - **Zotero:** used to saved and cite sources
 - **Gemini:** used for academic purpose.
+## Contact Me 
+- Professional Link (I don't have one)
 ## Goals
 As a first-year Data Science student, I plan to continue updating this repository with projects, case studies, and reflections as I build deeper technical skills in machine learning, data analysis, and responsible AI.
 
