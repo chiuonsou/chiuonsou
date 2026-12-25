@@ -1,16 +1,23 @@
-## Hi there 👋
+# My Digital Literacy & AI Portfolio
 
-<!--
-**chiuonsou/chiuonsou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello everyone! Welcome to my portfolio documenting my journey in digital literacy, artificial intelligence, and responsible technology use.
 
-Here are some ideas to get you started:
+## About Me
+- **Name:** Sou Chiuon
+- **Program:** First-year Data Science student
+- **Institution:** Cambodia Academy of Digital Technology (CADT)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've Learned
+Throughout my coursework and exploration, I have developed foundational skills in working effectively and responsibly with AI:
+
+- **Verifying AI Output:** Fact-checking, cross-referencing sources, and identifying hallucinations or inaccuracies in AI-generated content.
+- **Prompt Engineering:** Designing clear, structured prompts to get accurate, relevant, and useful results from language models.
+- **AI Ethics:** Understanding bias, fairness, transparency, and accountability.
+- **AI Safety:** Applying best practices for privacy, data protection, and safe everyday use of AI tools.
+- **Researching with AI:** Using AI assistants to streamline literature discovery, summarize complex topics, and organize research while maintaining academic integrity.
+
+## Goals
+As a first-year Data Science student, I plan to continue updating this repository with projects, case studies, and reflections as I build deeper technical skills in machine learning, data analysis, and responsible AI.
+
+---
+*Thanks for visiting my portfolio!*
