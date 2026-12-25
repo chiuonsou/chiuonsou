@@ -14,7 +14,7 @@ Throughout my coursework and exploration, I have developed foundational skills i
 - **Prompt Engineering:** Designing clear, structured prompts to get accurate, relevant, and useful results from language models.
 - **AI Ethics:** Understanding bias, fairness, transparency, and accountability.
 - **AI Safety:** Applying best practices for privacy, data protection, and safe everyday use of AI tools.
-- **Researching with AI:** Using AI assistants to streamline literature discovery, summarize complex topics, and organize research while maintaining academic integrity.
+- **Researching with AI:** Using AI to summarize complex topics, and organize research while maintaining academic integrity.
 
 ## Goals
 As a first-year Data Science student, I plan to continue updating this repository with projects, case studies, and reflections as I build deeper technical skills in machine learning, data analysis, and responsible AI.
