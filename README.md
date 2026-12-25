@@ -1,6 +1,6 @@
 # My Digital Literacy & AI Portfolio
 
-Hello everyone! Welcome to my portfolio documenting my journey in digital literacy, artificial intelligence, and responsible technology use.
+Hello everyone! Welcome to my portfolio document.
 
 ## About Me
 - **Name:** Sou Chiuon
